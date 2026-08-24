@@ -1,0 +1,79 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments & Packages
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+conda-env/
+
+# Jupyter Notebook & Checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# MLflow runs & artifacts (Data eksperimen lokal berukuran besar)
+mlruns/
+**/mlruns/
+mlartifacts/
+**/mlartifacts/
+
+# Prometheus / Grafana data & runtime storage
+data/
+prometheus_data/
+grafana_data/
+
+# Environment variables & secrets (Kredensial, API Keys, Token)
+.env
+.env.*
+!.env.example
+secrets.json
+*.pem
+*.key
+
+# Model artifacts / binary model files (Jika ukuran file > 100MB gunakan Git LFS/DVC)
+# *.pkl
+# *.joblib
+# *.h5
+# *.onnx
+
+# OS / Editor specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
